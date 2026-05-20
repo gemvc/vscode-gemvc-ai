@@ -14,8 +14,8 @@
   "contributes": {
     "commands": [
       {
-        "command": "vscode-gemvc-ai.helloWorld",
-        "title": "Hello World"
+        "command": "vscode-gemvc-ai.generateCode",
+        "title": "GEMVC: Generate Code via Ollama"
       }
     ]
   },
